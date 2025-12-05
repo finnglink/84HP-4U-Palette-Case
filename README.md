@@ -1,4 +1,4 @@
-# 84HP-4U-Palette-Case
+# 84HP 4U Palette Case
 Modding the Intellijel Palette case to be 84HP instead of 62HP wide.
 
 ![](/03_images/img001.jpg)
@@ -11,6 +11,7 @@ In my opinion, the Intellijel palette cases are almost the perfect eurorack case
 ```
 I’m not affiliated with Intellijel or any other mentioned company.
 This was born as a hobby project to build a case that fits my needs.
+Following this guide will probably void your warranty.
 I’m not an engineer or electronics expert, so proceed with caution
 and at your own risk. I’m not responsible for any harm done to
 you or your belongings. 
@@ -19,10 +20,18 @@ you or your belongings.
 <br/>
 
 ### Table of contents
-[Customize / CAD](#customize!)   
+[Pictures](#pictures)<br/>
+[Customize / CAD](#customize)   
 [Bill of materials](#bill-of-materials)  
 [Build guide](#build-guide)  
-[Thanks](#thanks)  
+[Some final words](#the-end)  
+
+<br/>
+
+## Pictures
+
+![](/03_images/img002.jpg)
+![](/03_images/img005.jpg)![](/03_images/img006.jpg)![](/03_images/img007.jpg)
 
 <br/>
 
@@ -69,7 +78,7 @@ The wooden sides were cut from 3mm walnut plywood on a Creality Falcon A1 10W, w
 |     | M3 square sliding nuts                   | count the numbers of holes on the modules you want to use, and add a few extra. One for every 4-6HP should be plenty  |
 | Optional    | 4x threaded strip                 | if you’re not a crazy person like me  |
 | Optional    | wood stain / oil of your choice                 | for laser cut sides |
-| Optional    | GX12 3-pin socket                | for power extension  |
+| Optional    | GX12 3-pin socket                | for power extension [Amazon](https://www.amazon.de/QitinDasen-Luftfahrt-Stecker-Drahtverbinder-Schutzkappe-Schraubenzieher/dp/B08GY6SLS6/ref=sr_1_1_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3R2STN29ZLNHQ&dib=eyJ2IjoiMSJ9.Au9RZd0YXyWvx2oQIAbNIKaw3CheXqy0gWlmI7vWyjTLrKjYB4LFnPFz0bk_FTwkKaqkUcvo71BLmNGd9p3YWUR7mkqQpVb_-fie7-NaeEOxNzeiWMcbWdnWyznjh2UYYraASHy1ngVE5mhXoaU7fipvbtgbLDM_qjeKmshfHay-owoY47Nltkdvm2i4-5Ho-XbpoqIWFcbIpx9TrENivCLDcnyR2uuElIEjtBQ9AB4.9ntx7LYQ6Eva_P9-QPQE7rbOKB5Q5KXUbltAjKtF_lY&dib_tag=se&keywords=gx12+3+pin&qid=1764957514&sprefix=gx12+3+pi%2Caps%2C112&sr=8-1-spons&aref=2LsIgiWNKF&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
 | Optional    | 11pcs Befaco Bananuts in different colors                | see [build guide](#build-guide)  |
 
 
@@ -79,6 +88,10 @@ The wooden sides were cut from 3mm walnut plywood on a Creality Falcon A1 10W, w
 ### Taking apart the Intellijel Palette:
 
 The palettes are very well designed, to a point where you have to be extra careful when taking it apart to not break something, because it’s all fit to precision. This is a little guide, but proceed with caution and at your own risk – I’m not responsible for any damages to your cases.
+
+```
+Again, proceed at your own risk, and the next steps will void your warranty.
+```
 
 - Remove the 6 top screws and carefully take out the rails. Don’t loose the threaded strips, they can just slide out
 - Hold onto the four little nuts with a wrench, and remove the four shorter screws. Now you can take off the sides
@@ -108,12 +121,10 @@ The palettes are very well designed, to a point where you have to be extra caref
 - Add power cables and modules
 - Enjoy!
 
-Show me your builds! Tag me on instagram (@glnnnk.art) or send me pictures. If you have any questions, message me.
 
-## Thanks
-A huge *Thank You* to the legendary [scanner-darkly](https://github.com/scanner-darkly) who not only implemented i2c2midi's Teletype OPs, but also joined forces with me in designing the feature set and OP concept for MKII.
 
-Also, many thanks to everyone who contributed and helped making this module a reality (in no particular order): [Ansome](https://www.instagram.com/ansomeuk/), [Tom Whitwell](https://twitter.com/tomwhitwell), [Konstantine](https://www.instagram.com/konstantine.f/), [mxmxmx](https://github.com/mxmxmx), [littlescale](https://www.instagram.com/littlescale/), [non.verbal.poetry](https://www.instagram.com/non.verbal.poetry/), [
-free_art_ideas](https://www.instagram.com/free_art_ideas/).
+## The End
+Show me your builds! Tag me on instagram [@glnnk.art](https://www.instagram.com/glnnk.art) or send me pictures. If you have any questions, message me.
+Check out my music on [YouTube](https://www.youtube.com/finnglink). You can [Buy me a coffee](https://www.paypal.com/paypalme/finnglink) if you've found my work helpful :)
 
 
