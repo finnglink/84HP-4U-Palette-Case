@@ -125,6 +125,6 @@ Again, proceed at your own risk, and the next steps will void your warranty.
 
 ## The End
 Show me your builds! Tag me on instagram [@glnnk.art](https://www.instagram.com/glnnk.art) or send me pictures. If you have any questions, message me.
-Check out my music on [YouTube](https://youtu.be/0D2DNSaLf7c). You can [Buy me a coffee](https://www.paypal.com/paypalme/finnglink) if you've found my work helpful :)
+Check out my music on [YouTube](https://youtu.be/0D2DNSaLf7c). You can [Buy me a coffee](https://www.paypal.com/paypalme/finnkullrich) if you've found my work helpful :)
 
 
